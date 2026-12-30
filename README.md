@@ -344,7 +344,6 @@ intelligent-llm-routing/
 ├── 07_08_Router_Feedback.ipynb
 ├── 09_Router_Comparison.ipynb
 ├── Research_Report.pdf
-└── Project_Presentation.pdf
 ```
 
 ## Getting Started
@@ -396,7 +395,6 @@ Never commit API keys or other credentials to the repository.
 ## Project Documentation
 
 - [Research Report](Research_Report.pdf)
-- [Project Presentation](Project_Presentation.pdf)
 
 ## Research References
 
